@@ -1,0 +1,9 @@
+Security Best Practices
+
+Implement:
+
+Argon2 password hashing
+
+RBAC (Admin / Analyst)
+
+user folder isolation

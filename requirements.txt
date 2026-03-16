@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+plotly
+matplotlib
+seaborn
+mysql-connector-python
+argon2-cffi
+scikit-learn
+xgboost
+joblib
+jinja2
+weasyprint
+openpyxl
+python-dotenv
+bcrypt
